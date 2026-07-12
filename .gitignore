@@ -1,0 +1,28 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Fichiers de configuration sensibles
+config.php.local
+
+# Fichiers temporaires
+*.tmp
+*.log
+
+# Cache PHP
+__pycache__/
+
+# Node modules (si utilisé)
+node_modules/
+package-lock.json
+
+# Vendor composer (si utilisé)
+vendor/
+composer.lock
